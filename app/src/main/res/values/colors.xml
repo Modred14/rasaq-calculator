@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <!--
-  colors.xml — Theme 3: Emerald Forest
-  Deep forest greens with lime and gold accents.
+  colors.xml — Theme 4: Crimson Ember
+  Deep dark reds with hot ember and amber accents.
 -->
 <resources>
     <!-- ── Primary Palette ─────────────────────────────────── -->
@@ -14,9 +14,9 @@
     <color name="white">#FFFFFFFF</color>
 
     <!-- ── App Background Colors ───────────────────────────── -->
-    <color name="bg_primary">#0B1A10</color>
-    <color name="bg_card">#122318</color>
-    <color name="bg_display">#060E09</color>
+    <color name="bg_primary">#1A0A0A</color>
+    <color name="bg_card">#2A1010</color>
+    <color name="bg_display">#0E0505</color>
 
     <!-- ── Text Colors ─────────────────────────────────────── -->
     <color name="text_primary">#FFFFFFFF</color>
@@ -24,40 +24,40 @@
     <color name="text_hint">#55FFFFFF</color>
 
     <!-- ── Button Colors ───────────────────────────────────── -->
-    <color name="btn_digit">#1A3322</color>
-    <color name="btn_digit_pressed">#224430</color>
+    <color name="btn_digit">#3D1515</color>
+    <color name="btn_digit_pressed">#4F1C1C</color>
 
-    <color name="btn_function">#122318</color>
-    <color name="btn_function_text">#A5D6A7</color>
+    <color name="btn_function">#2A1010</color>
+    <color name="btn_function_text">#FFCDD2</color>
 
-    <color name="btn_operator">#39D353</color>
-    <color name="btn_operator_pressed">#57E86E</color>
+    <color name="btn_operator">#E53935</color>
+    <color name="btn_operator_pressed">#EF5350</color>
 
-    <color name="btn_equals">#39D353</color>
+    <color name="btn_equals">#E53935</color>
 
-    <color name="btn_scientific">#0D2217</color>
-    <color name="btn_scientific_text">#B9FF72</color>
+    <color name="btn_scientific">#2A0D0D</color>
+    <color name="btn_scientific_text">#FF8A65</color>
 
     <!-- ── Accent Colors ───────────────────────────────────── -->
-    <color name="accent_blue">#00C9A7</color>
-    <color name="accent_green">#39D353</color>
-    <color name="accent_orange">#FFD166</color>
-    <color name="accent_teal">#B9FF72</color>
-    <color name="accent_purple">#9B5DE5</color>
+    <color name="accent_blue">#FF6B6B</color>
+    <color name="accent_green">#FF8A65</color>
+    <color name="accent_orange">#FFAB40</color>
+    <color name="accent_teal">#FF80AB</color>
+    <color name="accent_purple">#CE93D8</color>
 
     <!-- ── Utility ─────────────────────────────────────────── -->
-    <color name="error_color">#FF4757</color>
-    <color name="divider">#1A3322</color>
+    <color name="error_color">#FF1744</color>
+    <color name="divider">#3D1515</color>
 
     <!-- Material theme colors -->
-    <color name="colorPrimary">#39D353</color>
-    <color name="colorPrimaryVariant">#1E8C35</color>
-    <color name="colorOnPrimary">#000000</color>
-    <color name="colorSecondary">#B9FF72</color>
+    <color name="colorPrimary">#E53935</color>
+    <color name="colorPrimaryVariant">#B71C1C</color>
+    <color name="colorOnPrimary">#FFFFFF</color>
+    <color name="colorSecondary">#FFAB40</color>
     <color name="colorOnSecondary">#000000</color>
-    <color name="colorBackground">#0B1A10</color>
-    <color name="colorSurface">#122318</color>
+    <color name="colorBackground">#1A0A0A</color>
+    <color name="colorSurface">#2A1010</color>
     <color name="colorOnSurface">#FFFFFF</color>
-    <color name="colorError">#FF4757</color>
+    <color name="colorError">#FF1744</color>
     <color name="colorOnError">#FFFFFF</color>
 </resources>
